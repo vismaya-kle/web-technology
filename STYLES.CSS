@@ -1,0 +1,12 @@
+ H2{
+            COLOR:BLUE;
+            text-align: CENTER;
+        }
+        H1{
+            COLOR:BLACK;
+            text-align: RIGHT;
+        }
+        P{
+            font-size: x-large;
+            COLOR:GREEN;
+        }
